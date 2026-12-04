@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: k8s-jefe
+expected_outcome: |
+  Un tablero visual en HTML, en español y con la identidad de Trianametria Software, que abre en nivel sencillo. Explica Kubernetes sin jerga, con un mapa mental, una analogía cotidiana con su límite y al menos un mecanismo en movimiento. Deja claro por qué una empresa lo necesitaría.

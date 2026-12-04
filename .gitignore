@@ -1,0 +1,6 @@
+# Paquete generado por scripts/empaquetar.ps1
+*.skill
+
+# Resultados de las pruebas y páginas de prueba generadas
+ws/
+pruebas/
